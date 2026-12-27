@@ -1,0 +1,9 @@
+/.dart_tool/
+/firmware/.pio/
+/firmware/include/rf_local.h
+/mobile/.dart_tool/
+/mobile/build/
+/mobile/pubspec_overrides.yaml
+/entrega/
+*.log
+__pycache__/
